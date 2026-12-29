@@ -1,3 +1,3 @@
 ![Превью проекта][def]
 
-[def]: ./img/Desktop.png
+[def]: https://github.com/PetrLevchenko/Aron/blob/main/img/Desktop.png?raw=true
